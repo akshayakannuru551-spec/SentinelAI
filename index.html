@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://unpkg.com/lucide@latest"></script>
+
+  <title>SentinelAI | Security Operations Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">🛡</div>
+      <div>
+        <h2>SentinelAI</h2>
+        <p class="sidebar-subtitle">SECURITY OPERATIONS</p>
+      </div>
+    </div>
+
+    <p class="nav-heading">WORKSPACE</p>
+
+    <nav>
+      <a href="#dashboard" class="active">
+        <i data-lucide="layout-dashboard"></i>
+        <span>Overview</span>
+      </a>
+      
+      <a href="#login-investigation">
+        <i data-lucide="shield-alert"></i>
+        <span>Login Security</span>
+      </a>
+      
+      <a href="#phishing-investigation">
+        <i data-lucide="mail-warning"></i>
+        <span>Phishing Analysis</span>
+      </a>
+      
+      <a href="#agent-analysis">
+        <i data-lucide="bot"></i>
+        <span>AI Agents</span>
+      </a>
+      
+      <a href="#incident-report">
+        <i data-lucide="file-chart-column"></i>
+        <span>Incident Reports</span>
+      </a>
+      
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="system-indicator"></div>
+      <div>
+        <strong>SentinelAI System</strong>
+        <p>Local demo environment</p>
+      </div>
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+
+      <div>
+        <p class="breadcrumb">WORKSPACE / SECURITY CENTER</p>
+        <h1>Security Operations Center</h1>
+        <p class="page-description">
+          Monitor threats, investigate suspicious activity and manage incidents.
+        </p>
+      </div>
+
+      <div class="topbar-right">
+        <span class="system-badge">
+          <span class="live-dot"></span>
+          LOCAL SYSTEM
+        </span>
+
+        <span class="demo-label">DEMO MODE</span>
+      </div>
+
+    </header>
+
+
+    <!-- DASHBOARD -->
+    <section id="dashboard">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SECURITY OVERVIEW</p>
+          <h2>Threat Monitoring Dashboard</h2>
+          <p class="muted">Your security activity at a glance.</p>
+        </div>
+      </div>
+
+
+      <!-- METRIC CARDS -->
+    <!-- METRIC CARDS -->
+    <div class="cards">
+    
+      <div class="card metric-card">
+        <div class="metric-top">
+          <span>Total Alerts</span>
+          <span class="metric-icon blue">
+            <i data-lucide="bell-ring"></i>
+          </span>
+        </div>
+        <h2 id="total-alerts">-</h2>
+        <p class="metric-caption">Combined dataset alerts</p>
+      </div>
+    
+      <div class="card metric-card">
+        <div class="metric-top">
+          <span>Login Alerts</span>
+          <span class="metric-icon purple">
+            <i data-lucide="shield-alert"></i>
+          </span>
+        </div>
+        <h2 id="login-alerts">-</h2>
+        <p class="metric-caption">Suspicious login activity</p>
+      </div>
+    
+      <div class="card metric-card">
+        <div class="metric-top">
+          <span>Phishing Alerts</span>
+          <span class="metric-icon orange">
+            <i data-lucide="mail-warning"></i>
+          </span>
+        </div>
+        <h2 id="phishing-alerts">-</h2>
+        <p class="metric-caption">Phishing-labelled records</p>
+      </div>
+    
+      <div class="card metric-card">
+        <div class="metric-top">
+          <span>Investigations</span>
+          <span class="metric-icon green">
+            <i data-lucide="scan-search"></i>
+          </span>
+        </div>
+        <h2 id="investigation-count">0</h2>
+        <p class="metric-caption">Investigation sessions</p>
+      </div>
+    
+    </div>
+
+      <!-- DASHBOARD PANELS -->
+    <!-- DASHBOARD PANELS -->
+    <div class="dashboard-grid">
+    
+      <div class="panel dashboard-panel">
+    
+        <div class="panel-heading">
+          <div>
+            <h3>Security Activity</h3>
+            <p>Dataset monitoring overview</p>
+          </div>
+          <span class="panel-tag">OVERVIEW</span>
+        </div>
+    
+        <div class="empty-chart">
+          <div class="chart-symbol">
+            <i data-lucide="chart-no-axes-combined"></i>
+          </div>
+          <h3>Activity Analytics</h3>
+          <p>Charts will display your actual dataset statistics.</p>
+        </div>
+    
+      </div>
+    
+    
+      <div class="panel dashboard-panel">
+    
+        <div class="panel-heading">
+          <div>
+            <h3>Threat Intelligence</h3>
+            <p>Security investigation sources</p>
+          </div>
+        </div>
+    
+        <div class="source-item">
+          <div class="source-icon blue">
+            <i data-lucide="shield-check"></i>
+          </div>
+          <div class="source-info">
+            <strong>Login Security</strong>
+            <p>Authentication monitoring</p>
+          </div>
+          <span class="source-arrow">
+            <i data-lucide="arrow-right"></i>
+          </span>
+        </div>
+    
+        <div class="source-item">
+          <div class="source-icon orange">
+            <i data-lucide="mail-warning"></i>
+          </div>
+          <div class="source-info">
+            <strong>Email Security</strong>
+            <p>Phishing investigation</p>
+          </div>
+          <span class="source-arrow">
+            <i data-lucide="arrow-right"></i>
+          </span>
+        </div>
+    
+        <div class="source-item">
+          <div class="source-icon purple">
+            <i data-lucide="bot"></i>
+          </div>
+          <div class="source-info">
+            <strong>AI Analysis</strong>
+            <p>Qwen3 investigation engine</p>
+          </div>
+          <span class="source-arrow">
+            <i data-lucide="arrow-right"></i>
+          </span>
+        </div>
+    
+      </div>
+    
+    </div>
+    
+    
+    <!-- ALERT QUEUE -->
+    <div class="panel alert-panel">
+    
+      <div class="panel-heading">
+        <div>
+          <h3>Security Alert Center</h3>
+          <p>Investigate suspicious security activity.</p>
+        </div>
+        <span class="panel-tag">ALERTS</span>
+      </div>
+    
+      <div class="empty-state">
+        <div class="empty-icon">
+          <i data-lucide="bell-ring"></i>
+        </div>
+        <h3>Awaiting investigation data</h3>
+        <p>Upload your login or phishing dataset to begin monitoring.</p>
+      </div>
+    
+    </div>
+    
+    </section>
+    
+    
+    <!-- LOGIN INVESTIGATION -->
+    <section id="login-investigation" class="panel">
+    
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">AUTHENTICATION SECURITY</p>
+          <h2>Login Investigation</h2>
+          <p class="muted">
+            Detect suspicious login activity and account takeover indicators.
+          </p>
+        </div>
+    
+        <span class="section-icon">
+          <i data-lucide="shield-alert"></i>
+        </span>
+      </div>
+    
+      <div class="action-area">
+        <input type="file" id="login-file" accept=".json,.csv">
+    
+        <button type="button" id="clear-login-file" class="secondary-button">
+          Clear File
+        </button>
+    
+        <button type="button" id="upload-investigate">
+          Upload and Investigate
+          <i data-lucide="arrow-right"></i>
+        </button>
+      </div>
+
+
+    <!-- LOGIN INVESTIGATION -->
+    <section id="login-investigation" class="panel">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">AUTHENTICATION SECURITY</p>
+          <h2>Login Investigation</h2>
+          <p class="muted">
+            Detect suspicious login activity and account takeover indicators.
+          </p>
+        </div>
+        <span class="section-icon">◈</span>
+      </div>
+
+      <div class="action-area">
+        <input type="file" id="login-file" accept=".json,.csv">
+
+        <button type="button" id="clear-login-file" class="secondary-button">
+          Clear File
+        </button>
+
+        <button type="button" id="upload-investigate">
+          Upload and Investigate →
+        </button>
+      </div>
+
+      <p id="upload-status" class="status-message">No file selected.</p>
+
+      <div class="data-panel">
+        <h3>Login Dataset Analysis</h3>
+        <div id="login-data">
+          <p>Upload a dataset to see its results.</p>
+        </div>
+      </div>
+
+      <div id="suspicious-users"></div>
+
+    </section>
+
+
+    <!-- PHISHING INVESTIGATION -->
+    <section id="phishing-investigation" class="panel">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EMAIL SECURITY</p>
+          <h2>Phishing Investigation</h2>
+          <p class="muted">
+            Analyse email datasets and identify phishing indicators.
+          </p>
+        </div>
+        <span class="section-icon">✉</span>
+      </div>
+
+      <div class="action-area">
+
+        <input type="file" id="phishing-file" accept=".json,.csv">
+
+        <button type="button" id="clear-phishing-file" class="secondary-button">
+          Clear File
+        </button>
+
+        <button type="button" id="investigate-phishing">
+          Upload and Investigate →
+        </button>
+
+      </div>
+
+      <p id="phishing-status" class="status-message">
+        No file selected.
+      </p>
+
+      <div class="data-panel">
+        <h3>Phishing Dataset Analysis</h3>
+        <div id="phishing-data">
+          <p>Upload a dataset to see its results.</p>
+        </div>
+      </div>
+
+      <div id="phishing-samples"></div>
+
+    </section>
+
+
+    <!-- AI AGENT CENTER -->
+    <section id="agent-analysis" class="panel">
+    
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">INTELLIGENT SECURITY OPERATIONS</p>
+          <h2>AI Agent Center</h2>
+          <p class="muted">
+            Investigate threats using SentinelAI's AI analysis engine.
+          </p>
+        </div>
+        <span class="section-icon">
+          <i data-lucide="bot"></i>
+        </span>
+      </div>
+    
+      <!-- AGENT ARCHITECTURE -->
+      <div class="agent-grid">
+    
+        <div class="agent-card">
+          <div class="agent-icon">
+            <i data-lucide="shield-check"></i>
+          </div>
+          <h3>Threat Detection Agent</h3>
+          <p>Identifies suspicious login activity and phishing indicators.</p>
+          <span class="status">Detection logic available</span>
+        </div>
+    
+        <div class="agent-card">
+          <div class="agent-icon">
+            <i data-lucide="search-check"></i>
+          </div>
+          <h3>Investigation Agent</h3>
+          <p>Examines suspicious records and explains possible threats.</p>
+          <span class="status">Qwen3 endpoints available</span>
+        </div>
+    
+        <div class="agent-card">
+          <div class="agent-icon">
+            <i data-lucide="file-chart-column"></i>
+          </div>
+          <h3>Risk & Report Agent</h3>
+          <p>Assesses incident risk and prepares security reports.</p>
+          <span class="status pending">Development pending</span>
+        </div>
+    
+      </div>
+    
+      <!-- PHISHING AI -->
+      <div class="ai-investigation-box">
+    
+        <div class="ai-box-heading">
+          <div>
+            <span class="eyebrow">EMAIL THREAT ANALYSIS</span>
+            <h3>Phishing AI Investigation</h3>
+          </div>
+          <span class="ai-label">QWEN3</span>
+        </div>
+    
+        <p>
+          Analyse saved phishing records and generate AI-powered findings.
+        </p>
+    
+        <button type="button" id="run-ai-phishing">
+          Run Phishing AI Investigation
+          <i data-lucide="arrow-right"></i>
+        </button>
+    
+        <p id="ai-phishing-status" class="status-message">
+          Phishing AI investigation not started.
+        </p>
+    
+        <div id="agent-results">
+          <p>No phishing investigation started yet.</p>
+        </div>
+    
+      </div>
+    
+      <!-- LOGIN AI -->
+      <div class="ai-investigation-box">
+    
+        <div class="ai-box-heading">
+          <div>
+            <span class="eyebrow">AUTHENTICATION THREAT ANALYSIS</span>
+            <h3>Login AI Investigation</h3>
+          </div>
+          <span class="ai-label">QWEN3</span>
+        </div>
+    
+        <p>
+          Examine saved login records and identify possible security risks.
+        </p>
+    
+        <button type="button" id="run-ai-login">
+          Run Login AI Investigation
+          <i data-lucide="arrow-right"></i>
+        </button>
+    
+        <p id="ai-login-status" class="status-message">
+          Login AI investigation not started.
+        </p>
+    
+        <div id="login-agent-results">
+          <p>No login investigation started yet.</p>
+        </div>
+    
+      </div>
+    
+    </section>
+    
+    <!-- INCIDENT REPORT -->
+    <section id="incident-report" class="panel">
+    
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SECURITY RESPONSE</p>
+          <h2>Incident Reports</h2>
+          <p class="muted">
+            AI-powered risk assessment and analyst response approvals.
+          </p>
+        </div>
+        <span class="section-icon">
+          <i data-lucide="file-chart-column"></i>
+        </span>
+      </div>
+    
+      <!-- Risk Assessment Agent -->
+      <div class="ai-investigation-box">
+    
+        <div class="ai-box-heading">
+          <h3>Risk Assessment & Report Agent</h3>
+          <span class="ai-label">QWEN3 AI</span>
+        </div>
+    
+        <p class="muted">
+          Generate an incident risk report using suspicious login
+          records and phishing email samples.
+        </p>
+    
+        <label for="risk-login-files">Select Login Datasets</label>
+        <input type="file" id="risk-login-files" accept=".json,.csv" multiple>
+    
+        <label for="risk-phishing-files">Select Phishing Datasets</label>
+        <input type="file" id="risk-phishing-files" accept=".json,.csv" multiple>
+    
+        <button type="button" id="generate-risk-report">
+          Generate Risk Assessment
+          <i data-lucide="arrow-right"></i>
+        </button>
+    
+        <p id="risk-report-status" class="status-message">
+          Awaiting risk assessment.
+        </p>
+    
+        <div id="risk-report-results">
+          <p>No risk assessment generated yet.</p>
+    
+          <!-- Risk Level Cards -->
+          <div class="risk-summary" hidden>
+    
+            <div class="risk-card high-risk">
+              <h3>HIGH RISK</h3>
+              <h2 id="high-risk-count">--</h2>
+              <p>Critical security incidents</p>
+            </div>
+    
+            <div class="risk-card medium-risk">
+              <h3>MEDIUM RISK</h3>
+              <h2 id="medium-risk-count">--</h2>
+              <p>Potential security incidents</p>
+            </div>
+    
+            <div class="risk-card low-risk">
+              <h3>LOW RISK</h3>
+              <h2 id="low-risk-count">--</h2>
+              <p>Low-priority incidents</p>
+            </div>
+    
+          </div>
+    
+          <!-- AI Generated Summary -->
+          <div class="ai-summary" hidden>
+            <h3>AI Risk Analysis</h3>
+            <p id="ai-risk-summary"></p>
+          </div>
+    
+          <!-- Incident Details -->
+          <div id="risk-incident-details"></div>
+    
+        </div>
+      </div>
+    
+      <!-- Existing Incident Report -->
+      <!-- INCIDENT REPORT -->
+    <!-- INCIDENT RESPONSE REPORT -->
+    <div class="incident-card">
+    
+      <div class="incident-card-heading">
+        <div class="incident-title">
+          <span class="incident-icon">
+            <i data-lucide="clipboard-list"></i>
+          </span>
+          <div>
+            <h3>Incident Response Report</h3>
+            <p>Security investigation output</p>
+          </div>
+        </div>
+      </div>
+    
+      <div id="report-results">
+        <div class="report-empty-state">
+          <i data-lucide="file-text"></i>
+          <h3>No incident report available</h3>
+          <p>Incident response details will appear here when the approval workflow is connected.</p>
+        </div>
+      </div>
+    
+    </div>
+    
+    <!-- ANALYST APPROVAL -->
+    <div id="response-actions" class="incident-card approval-card" hidden>
+    
+      <div class="incident-card-heading">
+        <div class="incident-title">
+          <span class="incident-icon">
+            <i data-lucide="user-check"></i>
+          </span>
+          <div>
+            <h3>Analyst Response Approval</h3>
+            <p>Human review before response actions</p>
+          </div>
+        </div>
+        <span class="approval-label">REVIEW REQUIRED</span>
+      </div>
+    
+      <p class="muted">
+        Review the proposed response before approving or rejecting it.
+      </p>
+    
+      <div class="approval-buttons">
+        <button type="button" id="approve-action">
+          <i data-lucide="check-circle"></i>
+          Approve Response
+        </button>
+    
+        <button type="button" id="reject-action" class="reject-button">
+          <i data-lucide="x-circle"></i>
+          Reject Response
+        </button>
+      </div>
+    
+      <p id="approval-status" class="status-message">
+        Waiting for analyst decision.
+      </p>
+    
+    </div>
+</section>
+    </main>
+    
+    <script src="script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+    </body>
+    
+    </html>
