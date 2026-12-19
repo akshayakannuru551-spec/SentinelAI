@@ -30,7 +30,7 @@ uploadButton.addEventListener("click", async () => {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:8000/upload/login",
+            "https://sentinelai-fy1j.onrender.com/upload/login",
             {
                 method: "POST",
                 body: formData
@@ -361,7 +361,7 @@ phishingButton.addEventListener("click", async () => {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:8000/upload/phishing",
+            "https://sentinelai-fy1j.onrender.com/upload/phishing",
             {
                 method: "POST",
                 body: formData
@@ -562,7 +562,7 @@ document.getElementById("run-ai-phishing").addEventListener("click", async funct
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:8000/ai/investigate/phishing"
+            "https://sentinelai-fy1j.onrender.com/ai/investigate/phishing"
         );
 
         const data = await response.json();
@@ -599,7 +599,7 @@ document.getElementById("run-ai-login").addEventListener("click", async function
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:8000/ai/investigate/login"
+            "https://sentinelai-fy1j.onrender.com/ai/investigate/login"
         );
 
         const data = await response.json();
@@ -660,7 +660,7 @@ document.getElementById("generate-risk-report")
         }
 
         const response = await fetch(
-            "http://127.0.0.1:8000/ai/assess-risk",
+            "https://sentinelai-fy1j.onrender.com/ai/assess-risk",
             {
                 method: "POST",
                 body: formData
