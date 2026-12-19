@@ -481,9 +481,9 @@ async def assess_security_risk(
     # --------------------------------
     # SELECT ONLY FIRST 5 RECORDS
     # --------------------------------
-
-        print("Total login records:", len(login_records))
+    print("Total login records:", len(login_records))
     print("Total phishing records:", len(phishing_records))
+
 
     def is_true(value):
         return str(value).strip().lower() in [
